@@ -1,12 +1,10 @@
 {
-  "version": "1.9.8",
+  "version": "1.9.9",
   "date": "2026-12-22",
   "changelog": [
-    "Photos des devis : elles sont copiées avec la base à l'enregistrement et font partie des sauvegardes ; vous pouvez déplacer ou ranger l'original. Une photo introuvable (disque débranché) n'est plus effacée du devis, et elle n'est plus déformée sur le PDF",
-    "Sauvegardes plus complètes : en plus de la base, les réglages de calcul (marges, taux horaire…), la présentation des PDF, les photos des devis, les PDF fournisseurs, le logo et les CGV. Une restauration remet aussi ces réglages en place. Sur un autre ordinateur, seuls le mot de passe de messagerie et les dossiers sont à indiquer de nouveau",
-    "Deuxième copie sur un NAS, un disque externe ou un dossier en ligne : tout y est recopié, et la date de la dernière copie est affichée",
-    "Si ce dossier est absent (NAS éteint, disque débranché), l'application prévient à la fermeture et propose de réessayer ; elle annonçait parfois une copie réussie à tort. Vérifiez votre dossier dans Sauvegardes",
-    "Fedora : la recherche de mises à jour et l'envoi d'e-mails fonctionnent avec l'AppImage"
+    "TVA : sur un acompte ou un paiement partiel aux montants ronds, la TVA et le HT du versement étaient coupés à l'euro (50 € versés sur 1 248 € : 8,00 € de TVA au lieu de 8,33 €). La déclaration et la balance de TVA sont corrigées. Les mois déjà déclarés peuvent monter un peu (moins d'un euro par versement) : comparez avec vos déclarations",
+    "Devis : réenregistrer un devis ne lui fait plus perdre le lien entre les temps et leur montage ; changer de montage retire bien les anciens temps, y compris sur un devis déjà touché",
+    "Devis : un contrecollé à prix nul, ou au m², reste un contrecollé à l'enregistrement (il devenait un carton)"
   ],
   "urls": {
     "linux_appimage": "https://github.com/chblitz62/LEtabli-releases/releases/latest/download/LEtabli_linux_x86_64.AppImage",
@@ -15,6 +13,6 @@
   },
   "oeuvre": "Un dimanche après-midi à l'île de la Grande Jatte (Georges Seurat, 1884)",
   "sha256": {
-    "linux_appimage": "3779c95bf2ae2fcebc21f8fb562e6285acfe9c6a280a57075a8296c33dff1bc2"
+    "linux_appimage": "bb850b657a11c73f35352d7ebd91098d25b2d9fea65a56e610f20678d2a4244b"
   }
 }
