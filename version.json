@@ -1,10 +1,11 @@
 {
-  "version": "1.9.9",
+  "version": "1.9.10",
   "date": "2026-12-22",
   "changelog": [
-    "TVA : sur un acompte ou un paiement partiel aux montants ronds, la TVA et le HT du versement étaient coupés à l'euro (50 € versés sur 1 248 € : 8,00 € de TVA au lieu de 8,33 €). La déclaration et la balance de TVA sont corrigées. Les mois déjà déclarés peuvent monter un peu (moins d'un euro par versement) : comparez avec vos déclarations",
-    "Devis : réenregistrer un devis ne lui fait plus perdre le lien entre les temps et leur montage ; changer de montage retire bien les anciens temps, y compris sur un devis déjà touché",
-    "Devis : un contrecollé à prix nul, ou au m², reste un contrecollé à l'enregistrement (il devenait un carton)"
+    "Catalogue : créer un article avec un code déjà utilisé remplaçait l'ancien sans prévenir. Le code est maintenant refusé et la fiche reste ouverte, avec votre saisie",
+    "Catalogue : corriger le nom d'un article ne touche plus à son prix ni à ses dimensions. Les prix à plus de deux décimales étaient arrondis, et un contrecollé vendu au m² perdait son prix",
+    "Montages : un prix tapé « 12,50 € » est compris ; il était enregistré à 0. Un prix illisible est signalé avant l'enregistrement",
+    "Catalogue : chercher une parenthèse ou un signe comme + ne provoque plus d'erreur"
   ],
   "urls": {
     "linux_appimage": "https://github.com/chblitz62/LEtabli-releases/releases/latest/download/LEtabli_linux_x86_64.AppImage",
@@ -13,6 +14,6 @@
   },
   "oeuvre": "Un dimanche après-midi à l'île de la Grande Jatte (Georges Seurat, 1884)",
   "sha256": {
-    "linux_appimage": "bb850b657a11c73f35352d7ebd91098d25b2d9fea65a56e610f20678d2a4244b"
+    "linux_appimage": "a45605013acd760cab66aa73d691946a8e9d1af826130abff1b292eeb9f2bb3c"
   }
 }
