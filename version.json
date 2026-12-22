@@ -1,21 +1,12 @@
 {
-  "version": "1.9.7",
+  "version": "1.9.8",
   "date": "2026-12-22",
   "changelog": [
-    "Déclarations URSSAF et export comptable (FEC) : montants corrigés quand la facture porte une remise, plusieurs exemplaires ou seulement de la main d'œuvre, et sans TVA ; un règlement de janvier va dans l'année où il est reçu. Comparez avec les déclarations et les FEC déjà envoyés",
-    "Dupliquer un devis : l'acompte et le statut ne sont plus recopiés (l'acompte comptait deux fois dans la TVA et l'URSSAF), et la liste des devis ne se vide plus après une duplication. Les devis touchés sont réparés à la mise à jour",
-    "Passage à 2027 : les codes fournisseurs ne repartent plus à 1, et les listes remontent un an en arrière au lieu du 1er janvier",
-    "Enregistrer un devis n'efface plus ses notes, son objet ni sa date d'acceptation ; un prix saisi à la main reste après un recalcul ; les modèles de devis s'ouvrent et s'enregistrent normalement",
-    "Factures : date de réception du paiement et date de remboursement à saisir, l'écran est enregistré avant la validation, confirmation demandée au clic droit ; après un avoir partiel, le PDF et le QR code demandent le bon reste à payer",
-    "Acompte ajouté au moment de facturer : sa date et son mode sont demandés, il compte dans le bon mois",
-    "Sauvegardes : dossier, fréquence, heure et nombre choisis sont enfin appliqués, les PDF des fournisseurs sont sauvegardés, et la restauration affiche son vrai résultat. Vérifiez vos réglages",
-    "E-mail : les changements de réglages sont pris en compte, « Tester » n'enregistre plus rien, les relances partent, et l'application ne se fige plus pendant l'envoi",
-    "Factur-X : les fichiers sont refaits selon la norme et contrôlés avant l'enregistrement",
-    "Factures d'achat : le PDF joint est toujours retrouvé, les remises et avoirs fournisseurs (montants négatifs) sont acceptés, les corrections sont gardées à la validation",
-    "Catalogue : après un tri, c'est bien l'article choisi qui s'ouvre ; modifier une baguette garde son tarif à la barre ; un prix modifié à la main remplace le prix importé",
-    "Stock : la déduction est proposée depuis tous les écrans et compte tous les exemplaires ; une référence ajoutée depuis le catalogue n'est plus signalée en rupture avant d'avoir été comptée",
-    "Rentabilité filtrée par année, fiche atelier et bons de commande fournisseurs lisibles, import de contacts réparé, déclaration URSSAF en PDF, chronomètre et montages protégés à la fermeture",
-    "Mises à jour : seules les adresses sécurisées et les fichiers vérifiables sont acceptés"
+    "Photos des devis : elles sont copiées avec la base à l'enregistrement et font partie des sauvegardes ; vous pouvez déplacer ou ranger l'original. Une photo introuvable (disque débranché) n'est plus effacée du devis, et elle n'est plus déformée sur le PDF",
+    "Sauvegardes plus complètes : en plus de la base, les réglages de calcul (marges, taux horaire…), la présentation des PDF, les photos des devis, les PDF fournisseurs, le logo et les CGV. Une restauration remet aussi ces réglages en place. Sur un autre ordinateur, seuls le mot de passe de messagerie et les dossiers sont à indiquer de nouveau",
+    "Deuxième copie sur un NAS, un disque externe ou un dossier en ligne : tout y est recopié, et la date de la dernière copie est affichée",
+    "Si ce dossier est absent (NAS éteint, disque débranché), l'application prévient à la fermeture et propose de réessayer ; elle annonçait parfois une copie réussie à tort. Vérifiez votre dossier dans Sauvegardes",
+    "Fedora : la recherche de mises à jour et l'envoi d'e-mails fonctionnent avec l'AppImage"
   ],
   "urls": {
     "linux_appimage": "https://github.com/chblitz62/LEtabli-releases/releases/latest/download/LEtabli_linux_x86_64.AppImage",
@@ -24,6 +15,6 @@
   },
   "oeuvre": "Un dimanche après-midi à l'île de la Grande Jatte (Georges Seurat, 1884)",
   "sha256": {
-    "linux_appimage": "d67512dec1e1866eb51daf20b614f02743c3ae3ec7e3cb3ac470b19dd963f95c"
+    "linux_appimage": "3779c95bf2ae2fcebc21f8fb562e6285acfe9c6a280a57075a8296c33dff1bc2"
   }
 }
