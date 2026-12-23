@@ -1,11 +1,11 @@
 {
-  "version": "1.9.10",
-  "date": "2026-12-22",
+  "version": "1.9.11",
+  "date": "2026-12-23",
   "changelog": [
-    "Catalogue : créer un article avec un code déjà utilisé remplaçait l'ancien sans prévenir. Le code est maintenant refusé et la fiche reste ouverte, avec votre saisie",
-    "Catalogue : corriger le nom d'un article ne touche plus à son prix ni à ses dimensions. Les prix à plus de deux décimales étaient arrondis, et un contrecollé vendu au m² perdait son prix",
-    "Montages : un prix tapé « 12,50 € » est compris ; il était enregistré à 0. Un prix illisible est signalé avant l'enregistrement",
-    "Catalogue : chercher une parenthèse ou un signe comme + ne provoque plus d'erreur"
+    "Import d'un tarif : un prix écrit en texte (« 12,50 € », « 1 250,00 ») est compris. Il était enregistré à 0",
+    "Import du tarif Euro : les contrecollés vont dans leur gamme, au prix d'achat à la plaque et avec leur nom. Ils pouvaient arriver dans les cartons, au prix de vente TTC. Si vous avez importé ce tarif par cette fenêtre, refaites l'import et contrôlez la gamme Cartons",
+    "Import : deux feuilles d'une même gamme s'ajoutent ; la seconde effaçait la première",
+    "Import : la fenêtre annonce les prix modifiés, les nouveaux articles et ceux qui seront retirés, puis fait une sauvegarde avant d'écrire. Un article sans prix n'est plus importé"
   ],
   "urls": {
     "linux_appimage": "https://github.com/chblitz62/LEtabli-releases/releases/latest/download/LEtabli_linux_x86_64.AppImage",
@@ -14,6 +14,6 @@
   },
   "oeuvre": "Un dimanche après-midi à l'île de la Grande Jatte (Georges Seurat, 1884)",
   "sha256": {
-    "linux_appimage": "a45605013acd760cab66aa73d691946a8e9d1af826130abff1b292eeb9f2bb3c"
+    "linux_appimage": "6d228b53567f86eefe33c00829c2ccd9e45afa7e448dc94b7d8dab70fd1f14c1"
   }
 }
