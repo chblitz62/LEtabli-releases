@@ -1,11 +1,10 @@
 {
-  "version": "1.9.12",
+  "version": "1.9.13",
   "date": "2026-12-24",
   "changelog": [
-    "Devis, « Ajouter une baguette » : nouvel onglet « Prix fournisseur » pour les baguettes dont le fournisseur donne lui-même le prix (Delf). Vous tapez le prix d'achat du cadre ; L'Établi applique votre coefficient, puis ajoute la livraison sans marge. Le coefficient et la livraison sont retenus pour la fois suivante",
-    "La livraison est comptée une seule fois, même pour plusieurs exemplaires ou deux baguettes du même fournisseur",
-    "Si vous changez les dimensions du cadre ensuite, le devis rappelle qu'il faut redemander le prix au fournisseur",
-    "Cadres alu : le devis prévient quand le kit de fixation 6607 est compté à 0 €, et dit où indiquer son prix"
+    "Factures : le QR code « Scanner pour payer » apparaît enfin dans l'application installée, à côté de votre IBAN, tant qu'il reste une somme à payer. Il manquait sans aucun message",
+    "QR code de paiement : le numéro de la facture est transmis comme libellé du virement, à la place prévue par la norme bancaire. Avant d'envoyer vos factures, scannez-en une avec l'application de votre banque pour vérifier le nom, l'IBAN et le montant",
+    "Factures : « Exporter Factur-X » fonctionne maintenant dans l'application installée. Il s'arrêtait sur une erreur, car des fichiers manquaient dans l'application"
   ],
   "urls": {
     "linux_appimage": "https://github.com/chblitz62/LEtabli-releases/releases/latest/download/LEtabli_linux_x86_64.AppImage",
@@ -14,6 +13,6 @@
   },
   "oeuvre": "Un dimanche après-midi à l'île de la Grande Jatte (Georges Seurat, 1884)",
   "sha256": {
-    "linux_appimage": "63369f67cf91d42a7e0f74667dde2c8cd55082032cc0fa707c2692d882354842"
+    "linux_appimage": "1ccd4af32b13bc9818dc765e2b35a2163a0296d939ad690427e755e3c0cb742c"
   }
 }
