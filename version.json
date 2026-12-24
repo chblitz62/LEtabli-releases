@@ -1,11 +1,11 @@
 {
-  "version": "1.9.11",
-  "date": "2026-12-23",
+  "version": "1.9.12",
+  "date": "2026-12-24",
   "changelog": [
-    "Import d'un tarif : un prix écrit en texte (« 12,50 € », « 1 250,00 ») est compris. Il était enregistré à 0",
-    "Import du tarif Euro : les contrecollés vont dans leur gamme, au prix d'achat à la plaque et avec leur nom. Ils pouvaient arriver dans les cartons, au prix de vente TTC. Si vous avez importé ce tarif par cette fenêtre, refaites l'import et contrôlez la gamme Cartons",
-    "Import : deux feuilles d'une même gamme s'ajoutent ; la seconde effaçait la première",
-    "Import : la fenêtre annonce les prix modifiés, les nouveaux articles et ceux qui seront retirés, puis fait une sauvegarde avant d'écrire. Un article sans prix n'est plus importé"
+    "Devis, « Ajouter une baguette » : nouvel onglet « Prix fournisseur » pour les baguettes dont le fournisseur donne lui-même le prix (Delf). Vous tapez le prix d'achat du cadre ; L'Établi applique votre coefficient, puis ajoute la livraison sans marge. Le coefficient et la livraison sont retenus pour la fois suivante",
+    "La livraison est comptée une seule fois, même pour plusieurs exemplaires ou deux baguettes du même fournisseur",
+    "Si vous changez les dimensions du cadre ensuite, le devis rappelle qu'il faut redemander le prix au fournisseur",
+    "Cadres alu : le devis prévient quand le kit de fixation 6607 est compté à 0 €, et dit où indiquer son prix"
   ],
   "urls": {
     "linux_appimage": "https://github.com/chblitz62/LEtabli-releases/releases/latest/download/LEtabli_linux_x86_64.AppImage",
@@ -14,6 +14,6 @@
   },
   "oeuvre": "Un dimanche après-midi à l'île de la Grande Jatte (Georges Seurat, 1884)",
   "sha256": {
-    "linux_appimage": "6d228b53567f86eefe33c00829c2ccd9e45afa7e448dc94b7d8dab70fd1f14c1"
+    "linux_appimage": "63369f67cf91d42a7e0f74667dde2c8cd55082032cc0fa707c2692d882354842"
   }
 }
