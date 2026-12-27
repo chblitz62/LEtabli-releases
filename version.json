@@ -1,10 +1,13 @@
 {
-  "version": "1.9.13",
-  "date": "2026-12-24",
+  "version": "1.9.14",
+  "date": "2026-12-27",
   "changelog": [
-    "Factures : le QR code « Scanner pour payer » apparaît enfin dans l'application installée, à côté de votre IBAN, tant qu'il reste une somme à payer. Il manquait sans aucun message",
-    "QR code de paiement : le numéro de la facture est transmis comme libellé du virement, à la place prévue par la norme bancaire. Avant d'envoyer vos factures, scannez-en une avec l'application de votre banque pour vérifier le nom, l'IBAN et le montant",
-    "Factures : « Exporter Factur-X » fonctionne maintenant dans l'application installée. Il s'arrêtait sur une erreur, car des fichiers manquaient dans l'application"
+    "Commande annulée : l'acompte déjà reçu reste compté dans la TVA et l'URSSAF, au mois où il est entré. Il disparaissait, même des mois déjà déclarés",
+    "À l'annulation d'une commande payée, L'Établi demande si la somme est gardée ou remboursée au client. Un remboursement est déduit à sa date, sans changer les mois passés",
+    "Une commande annulée avant cette version : si vous aviez rendu l'acompte, ouvrez Documents, choisissez la commande puis « Rembourser le client… », avec la date du remboursement",
+    "Un devis qui a reçu de l'argent ne se supprime plus : annulez-le",
+    "Factures : si l'horloge de l'ordinateur recule, le contrôle des factures validées n'affiche plus d'alerte à tort",
+    "Devis avec des frais fournisseur au mètre : le total à l'écran et le total enregistré sont toujours les mêmes. Ils pouvaient différer de quelques centimes, ou de quelques euros avec une baguette précoupée ; le total enregistré était le bon"
   ],
   "urls": {
     "linux_appimage": "https://github.com/chblitz62/LEtabli-releases/releases/latest/download/LEtabli_linux_x86_64.AppImage",
@@ -13,6 +16,6 @@
   },
   "oeuvre": "Un dimanche après-midi à l'île de la Grande Jatte (Georges Seurat, 1884)",
   "sha256": {
-    "linux_appimage": "1ccd4af32b13bc9818dc765e2b35a2163a0296d939ad690427e755e3c0cb742c"
+    "linux_appimage": "40e6447ed9ff7279fd0e8148af9c97353c427d79c13c01849f20ad8c7d416fd6"
   }
 }
