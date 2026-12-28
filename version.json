@@ -1,13 +1,10 @@
 {
-  "version": "1.9.14",
-  "date": "2026-12-27",
+  "version": "1.9.15",
+  "date": "2026-12-28",
   "changelog": [
-    "Commande annulée : l'acompte déjà reçu reste compté dans la TVA et l'URSSAF, au mois où il est entré. Il disparaissait, même des mois déjà déclarés",
-    "À l'annulation d'une commande payée, L'Établi demande si la somme est gardée ou remboursée au client. Un remboursement est déduit à sa date, sans changer les mois passés",
-    "Une commande annulée avant cette version : si vous aviez rendu l'acompte, ouvrez Documents, choisissez la commande puis « Rembourser le client… », avec la date du remboursement",
-    "Un devis qui a reçu de l'argent ne se supprime plus : annulez-le",
-    "Factures : si l'horloge de l'ordinateur recule, le contrôle des factures validées n'affiche plus d'alerte à tort",
-    "Devis avec des frais fournisseur au mètre : le total à l'écran et le total enregistré sont toujours les mêmes. Ils pouvaient différer de quelques centimes, ou de quelques euros avec une baguette précoupée ; le total enregistré était le bon"
+    "Bon de commande : une commande sans acompte versé garde son titre « Bon de commande » dans l'aperçu, l'export PDF, l'impression et l'e-mail lancés depuis l'éditeur. Elle sortait avec le titre « Devis »",
+    "Conditions générales de vente : le PDF choisi dans Paramètres, fiche Entreprise, est proposé d'office quand vous exportez ou imprimez depuis l'éditeur. Il fallait le rechercher à chaque fois",
+    "Numéros de devis : la fenêtre « ce qui change », ouverte après une mise à jour, n'en utilise plus. Elle pouvait en faire sauter jusqu'à 15. Les factures n'étaient pas touchées"
   ],
   "urls": {
     "linux_appimage": "https://github.com/chblitz62/LEtabli-releases/releases/latest/download/LEtabli_linux_x86_64.AppImage",
@@ -16,6 +13,6 @@
   },
   "oeuvre": "Un dimanche après-midi à l'île de la Grande Jatte (Georges Seurat, 1884)",
   "sha256": {
-    "linux_appimage": "40e6447ed9ff7279fd0e8148af9c97353c427d79c13c01849f20ad8c7d416fd6"
+    "linux_appimage": "06ec27058cce67047443a514939be1756870c0fa26c6b1d5f4f83e958b018308"
   }
 }
