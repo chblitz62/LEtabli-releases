@@ -1,10 +1,9 @@
 {
-  "version": "1.9.15",
-  "date": "2026-12-28",
+  "version": "1.9.16",
+  "date": "2026-12-29",
   "changelog": [
-    "Bon de commande : une commande sans acompte versé garde son titre « Bon de commande » dans l'aperçu, l'export PDF, l'impression et l'e-mail lancés depuis l'éditeur. Elle sortait avec le titre « Devis »",
-    "Conditions générales de vente : le PDF choisi dans Paramètres, fiche Entreprise, est proposé d'office quand vous exportez ou imprimez depuis l'éditeur. Il fallait le rechercher à chaque fois",
-    "Numéros de devis : la fenêtre « ce qui change », ouverte après une mise à jour, n'en utilise plus. Elle pouvait en faire sauter jusqu'à 15. Les factures n'étaient pas touchées"
+    "Fiche atelier ouverte depuis la liste des documents : les cotes du cadre et du verre sont écrites exactement. Elles étaient arrondies au centimètre (22,5 × 85,5 cm devenait 22 × 86 cm). Le devis, le bon de commande et la feuille d'atelier proposée au passage en commande étaient justes",
+    "Même fiche : cotes, quantités et acompte écrits avec une virgule"
   ],
   "urls": {
     "linux_appimage": "https://github.com/chblitz62/LEtabli-releases/releases/latest/download/LEtabli_linux_x86_64.AppImage",
@@ -13,6 +12,6 @@
   },
   "oeuvre": "Un dimanche après-midi à l'île de la Grande Jatte (Georges Seurat, 1884)",
   "sha256": {
-    "linux_appimage": "06ec27058cce67047443a514939be1756870c0fa26c6b1d5f4f83e958b018308"
+    "linux_appimage": "0263e9214445ca4e03b343bdd7e2f26c5b4907e545dc8943ec956694398257df"
   }
 }
