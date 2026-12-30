@@ -1,9 +1,10 @@
 {
-  "version": "1.9.16",
-  "date": "2026-12-29",
+  "version": "1.9.17",
+  "date": "2026-12-30",
   "changelog": [
-    "Fiche atelier ouverte depuis la liste des documents : les cotes du cadre et du verre sont écrites exactement. Elles étaient arrondies au centimètre (22,5 × 85,5 cm devenait 22 × 86 cm). Le devis, le bon de commande et la feuille d'atelier proposée au passage en commande étaient justes",
-    "Même fiche : cotes, quantités et acompte écrits avec une virgule"
+    "Données abîmées (coupure de courant, copie interrompue) : L'Établi le dit et propose de reprendre la dernière sauvegarde. Il se fermait sans un mot, ou s'ouvrait vide. Le fichier d'origine est toujours gardé",
+    "Restauration : un fichier qui n'est pas une sauvegarde de L'Établi est refusé. Il remplaçait toutes les données",
+    "Date saisie par erreur en l'an 9999 : elle ne bloque plus l'enregistrement et ne fait plus se fermer l'application"
   ],
   "urls": {
     "linux_appimage": "https://github.com/chblitz62/LEtabli-releases/releases/latest/download/LEtabli_linux_x86_64.AppImage",
@@ -12,6 +13,6 @@
   },
   "oeuvre": "Un dimanche après-midi à l'île de la Grande Jatte (Georges Seurat, 1884)",
   "sha256": {
-    "linux_appimage": "0263e9214445ca4e03b343bdd7e2f26c5b4907e545dc8943ec956694398257df"
+    "linux_appimage": "28cd06b8c1ae31e31354720b3b3c0ca7cd5fc91edb2aa59e58301c6f0d2b3e05"
   }
 }
