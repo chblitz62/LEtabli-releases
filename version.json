@@ -1,10 +1,9 @@
 {
-  "version": "1.9.17",
-  "date": "2026-12-30",
+  "version": "1.9.18",
+  "date": "2026-12-31",
   "changelog": [
-    "Données abîmées (coupure de courant, copie interrompue) : L'Établi le dit et propose de reprendre la dernière sauvegarde. Il se fermait sans un mot, ou s'ouvrait vide. Le fichier d'origine est toujours gardé",
-    "Restauration : un fichier qui n'est pas une sauvegarde de L'Établi est refusé. Il remplaçait toutes les données",
-    "Date saisie par erreur en l'an 9999 : elle ne bloque plus l'enregistrement et ne fait plus se fermer l'application"
+    "Créer une facture : avec un paiement en plusieurs fois, les champs de la page « Acompte » se recouvraient. Ils sont tous lisibles, et la page défile sur un petit écran. Les montants étaient justes",
+    "Bas des factures : les articles du Code de commerce cités sont ceux en vigueur (L441-9 et D441-5), et l'indemnité de 40 € est indiquée pour les clients professionnels seulement"
   ],
   "urls": {
     "linux_appimage": "https://github.com/chblitz62/LEtabli-releases/releases/latest/download/LEtabli_linux_x86_64.AppImage",
@@ -13,6 +12,6 @@
   },
   "oeuvre": "Un dimanche après-midi à l'île de la Grande Jatte (Georges Seurat, 1884)",
   "sha256": {
-    "linux_appimage": "28cd06b8c1ae31e31354720b3b3c0ca7cd5fc91edb2aa59e58301c6f0d2b3e05"
+    "linux_appimage": "bc72034ce328b9f2966a31db2aae5f9b736d858c8190b593d5045403b0f49571"
   }
 }
