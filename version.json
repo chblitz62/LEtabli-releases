@@ -1,9 +1,11 @@
 {
-  "version": "1.9.18",
-  "date": "2026-12-31",
+  "version": "1.9.19",
+  "date": "2027-01-02",
   "changelog": [
-    "Créer une facture : avec un paiement en plusieurs fois, les champs de la page « Acompte » se recouvraient. Ils sont tous lisibles, et la page défile sur un petit écran. Les montants étaient justes",
-    "Bas des factures : les articles du Code de commerce cités sont ceux en vigueur (L441-9 et D441-5), et l'indemnité de 40 € est indiquée pour les clients professionnels seulement"
+    "Restauration d'une sauvegarde : un numéro de facture déjà donné à un client ne sert plus une deuxième fois. L'Établi cite les factures faites après la sauvegarde ; si l'ancienne base est illisible ou sur un autre ordinateur, il demande le dernier numéro utilisé",
+    "Avoir sur une facture déjà payée : le remboursement peut être noté plus tard, avec sa date. Ouvrez la facture, puis « Enregistrer un remboursement… ». Il fallait le cocher en créant l'avoir, sinon la TVA et l'URSSAF ne le déduisaient jamais",
+    "Tarifs : le fichier fourni avec L'Établi ne remplace plus vos prix, par exemple après une restauration sur un autre ordinateur. Un fichier de tarifs incomplet est refusé, et L'Établi dit pourquoi",
+    "Écran d'une facture : après l'enregistrement d'un paiement, les champs ne se chevauchent plus sur un petit écran"
   ],
   "urls": {
     "linux_appimage": "https://github.com/chblitz62/LEtabli-releases/releases/latest/download/LEtabli_linux_x86_64.AppImage",
@@ -12,6 +14,6 @@
   },
   "oeuvre": "Un dimanche après-midi à l'île de la Grande Jatte (Georges Seurat, 1884)",
   "sha256": {
-    "linux_appimage": "bc72034ce328b9f2966a31db2aae5f9b736d858c8190b593d5045403b0f49571"
+    "linux_appimage": "8c1a19bc26d2e98422f52e89377da0db2a82330132151418eb5c4c219a5f8ab9"
   }
 }
